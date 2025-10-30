@@ -1,0 +1,22 @@
+{
+    "name": "jlaswell-community-marketplace",
+    "description": "Claude Code plugin marketplace for the Living in Software reading community",
+    "owner": {
+        "name": "jlaswell",
+        "url": "https://github.com/jlaswell"
+    },
+    "plugins": [
+        {
+            "name": "skill-builder",
+            "source": "./plugins/skill-builder",
+            "description": "Build and design effective Claude Code skills with step-by-step guidance",
+            "tags": [
+                "skill-development",
+                "skill-builder",
+                "workflow",
+                "tools",
+                "meta"
+            ]
+        }
+    ]
+}

@@ -14,7 +14,6 @@ The skill-builder plugin provides a comprehensive workflow for designing, implem
 
 ```shell
 /plugin marketplace add jlaswell/claude-community-marketplace
-# or
 /plugin install skill-builder@jlaswell-community-marketplace
 ```
 
